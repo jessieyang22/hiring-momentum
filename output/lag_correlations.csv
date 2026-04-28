@@ -1,0 +1,4 @@
+lag_quarters,pearson_r,p_value,n_obs,significant
+1,0.0097,0.8589,342,False
+2,0.1566,0.0047,324,True
+3,-0.0398,0.4881,306,False
