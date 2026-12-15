@@ -1,0 +1,94 @@
+ticker,status,reason,tried,boards,first_month,last_month,valid_months,growth_pairs,identity_share
+ADBE,dropped,"no whole-board Wayback capture for any tried token (board likely on Workday/iCIMS/own site, or token wrong)","greenhouse:adobe, lever:adobe",,,,,,
+CRM,dropped,"no whole-board Wayback capture for any tried token (board likely on Workday/iCIMS/own site, or token wrong)","greenhouse:salesforce, lever:salesforce",,,,,,
+NOW,dropped,"no whole-board Wayback capture for any tried token (board likely on Workday/iCIMS/own site, or token wrong)","greenhouse:servicenow, lever:servicenow",,,,,,
+HUBS,dropped,"no whole-board Wayback capture for any tried token (board likely on Workday/iCIMS/own site, or token wrong)","greenhouse:hubspot, greenhouse:hubspotjobs, lever:hubspot",,,,,,
+DDOG,kept,,greenhouse:datadog,greenhouse:datadog(32m),2018-02-28,2026-11-30,32.0,23.0,1.0
+SNOW,kept,,"greenhouse:snowflake, lever:snowflake, greenhouse:snowflakecomputing, ashby:snowflake",greenhouse:snowflakecomputing(7m) ashby:snowflake(15m),2019-11-30,2026-11-30,22.0,9.0,1.0
+WDAY,dropped,"no whole-board Wayback capture for any tried token (board likely on Workday/iCIMS/own site, or token wrong)","greenhouse:workday, lever:workday",,,,,,
+VEEV,dropped,"too little history: 14 valid months, 3 3-month growth pairs","lever:veeva, greenhouse:veeva",lever:veeva,2020-09-30,2026-11-30,,,
+CRWD,dropped,"no whole-board Wayback capture for any tried token (board likely on Workday/iCIMS/own site, or token wrong)","greenhouse:crowdstrike, lever:crowdstrike",,,,,,
+NET,dropped,"Yahoo history for this ticker starts 2019-09-30: only 6 posting months fall inside it (board archived mostly before the listing date, or ticker reused)",greenhouse:cloudflare,greenhouse:cloudflare(18m),2017-03-31,2026-11-30,18.0,10.0,1.0
+MDB,dropped,"only 4 calendar months with any whole-board capture (4 captures, 2017-04-03 to 2026-11-20); below the 12-month minimum, not fetched",greenhouse:mongodb,,,,,,
+ZS,kept,,"greenhouse:zscaler, lever:zscaler",greenhouse:zscaler(29m),2023-12-31,2026-11-30,29.0,23.0,1.0
+OKTA,dropped,"only 1 calendar months with any whole-board capture (1 captures, 2026-11-20 to 2026-11-20); below the 12-month minimum, not fetched",greenhouse:okta,,,,,,
+TWLO,kept,,greenhouse:twilio,greenhouse:twilio(83m),2017-02-28,2026-11-30,83.0,72.0,1.0
+DOCU,dropped,"no whole-board Wayback capture for any tried token (board likely on Workday/iCIMS/own site, or token wrong)","greenhouse:docusign, lever:docusign",,,,,,
+ESTC,dropped,"only 3 calendar months with any whole-board capture (3 captures, 2019-03-17 to 2026-11-20); below the 12-month minimum, not fetched","greenhouse:elastic, lever:elastic",,,,,,
+PATH,dropped,"only 9 calendar months with any whole-board capture (11 captures, 2019-08-19 to 2022-02-10); below the 12-month minimum, not fetched","greenhouse:uipath, lever:uipath",,,,,,
+GTLB,kept,,"greenhouse:gitlab, lever:gitlab",greenhouse:gitlab(79m),2019-05-31,2026-11-30,79.0,73.0,1.0
+S,dropped,"only 1 calendar months with any whole-board capture (1 captures, 2021-06-30 to 2021-06-30); below the 12-month minimum, not fetched","greenhouse:sentinellabs, greenhouse:sentinelone, lever:sentinelone",,,,,,
+CFLT,dropped,no Yahoo price history (delisted or renamed): Yahoo CFLT: HTTP 404,"greenhouse:confluent, lever:confluent, ashby:confluent",lever:confluent(20m) ashby:confluent(4m),2017-09-30,2026-03-31,24.0,7.0,1.0
+BILL,dropped,"too little history: 13 valid months, 2 3-month growth pairs","greenhouse:billcom, lever:bill, lever:billcom",lever:bill greenhouse:billcom,2019-08-31,2026-11-30,,,
+TEAM,kept,,"lever:atlassian, greenhouse:atlassian",lever:atlassian(18m),2020-03-31,2023-09-30,18.0,8.0,1.0
+ZM,dropped,"only 4 calendar months with any whole-board capture (49 captures, 2020-03-24 to 2020-06-22); below the 12-month minimum, not fetched","greenhouse:zoom, lever:zoom, greenhouse:zoomvideo",,,,,,
+BOX,kept,,"greenhouse:boxinc, greenhouse:box",greenhouse:boxinc(73m),2017-05-31,2026-11-30,73.0,59.0,1.0
+DT,dropped,"only 5 calendar months with any whole-board capture (6 captures, 2019-10-06 to 2021-06-04); below the 12-month minimum, not fetched","greenhouse:dynatrace, lever:dynatrace",,,,,,
+FROG,dropped,"only 2 calendar months with any whole-board capture (2 captures, 2025-07-25 to 2026-11-20); below the 12-month minimum, not fetched","greenhouse:jfrog, lever:jfrog",,,,,,
+ASAN,kept,,"greenhouse:asana, lever:asana",greenhouse:asana(52m),2017-11-30,2026-11-30,52.0,45.0,1.0
+PD,kept,,"greenhouse:pagerduty, lever:pagerduty",lever:pagerduty(7m) greenhouse:pagerduty(56m),2019-09-30,2026-11-30,63.0,45.0,1.0
+U,dropped,"only 1 calendar months with any whole-board capture (1 captures, 2016-11-30 to 2016-11-30); below the 12-month minimum, not fetched","greenhouse:unity3d, lever:unity",,,,,,
+DOCN,kept,,"greenhouse:digitalocean98, greenhouse:digitalocean, lever:digitalocean",greenhouse:digitalocean98(21m),2020-06-30,2022-09-30,21.0,17.0,1.0
+BRZE,kept,,"greenhouse:braze, lever:braze",greenhouse:braze(27m),2024-09-30,2026-11-30,27.0,24.0,1.0
+AMPL,kept,,"greenhouse:amplitude, lever:amplitude, ashby:amplitude",greenhouse:amplitude(67m) ashby:amplitude(1m),2019-07-31,2026-11-30,68.0,52.0,1.0
+FSLY,dropped,"only 3 calendar months with any whole-board capture (3 captures, 2021-05-26 to 2026-11-20); below the 12-month minimum, not fetched","greenhouse:fastly, lever:fastly",,,,,,
+TOST,dropped,"only 6 calendar months with any whole-board capture (8 captures, 2022-06-29 to 2026-11-20); below the 12-month minimum, not fetched","greenhouse:toast, lever:toast",,,,,,
+IOT,kept,,"greenhouse:samsara, lever:samsara",greenhouse:samsara(34m),2019-07-31,2026-11-30,34.0,13.0,1.0
+KVYO,dropped,"Yahoo history for this ticker starts 2023-09-30: only 2 posting months fall inside it (board archived mostly before the listing date, or ticker reused)","greenhouse:klaviyo, lever:klaviyo",greenhouse:klaviyo(14m),2021-06-30,2026-11-30,14.0,8.0,1.0
+RBRK,dropped,"only 6 calendar months with any whole-board capture (14 captures, 2019-12-16 to 2022-07-14); below the 12-month minimum, not fetched","greenhouse:rubrik, lever:rubrik",,,,,,
+DUOL,kept,,"greenhouse:duolingo, lever:duolingo",greenhouse:duolingo(82m),2019-07-31,2026-11-30,82.0,76.0,1.0
+ZI,dropped,"only 1 calendar months with any whole-board capture (1 captures, 2026-11-20 to 2026-11-20); below the 12-month minimum, not fetched","greenhouse:zoominfo, lever:zoominfo",,,,,,
+PLTR,kept,,"lever:palantir, greenhouse:palantir",lever:palantir(60m),2019-12-31,2026-11-30,60.0,43.0,1.0
+AI,dropped,"Yahoo history for this ticker starts 2020-12-31: only 7 posting months fall inside it (board archived mostly before the listing date, or ticker reused)","greenhouse:c3iot, lever:c3iot, lever:c3ai",greenhouse:c3iot(16m),2019-07-31,2025-04-30,16.0,6.0,1.0
+YEXT,kept,,"greenhouse:yext, lever:yext",greenhouse:yext(67m),2017-11-30,2026-11-30,67.0,53.0,1.0
+ZUO,dropped,"only 1 calendar months with any whole-board capture (1 captures, 2018-06-29 to 2018-06-29); below the 12-month minimum, not fetched","greenhouse:zuora, lever:zuora",,,,,,
+APPN,kept,,"greenhouse:appian, lever:appian",greenhouse:appian(71m),2019-07-31,2026-11-30,71.0,57.0,1.0
+NCNO,dropped,"no whole-board Wayback capture for any tried token (board likely on Workday/iCIMS/own site, or token wrong)","greenhouse:ncino, lever:ncino",,,,,,
+PCOR,dropped,"only 1 calendar months with any whole-board capture (1 captures, 2017-11-20 to 2017-11-20); below the 12-month minimum, not fetched","greenhouse:procoretechnologies, greenhouse:procore, lever:procore",,,,,,
+APPF,dropped,"only 2 calendar months with any whole-board capture (4 captures, 2026-11-14 to 2026-12-06); below the 12-month minimum, not fetched","greenhouse:appfolio, lever:appfolio, ashby:appfolio",,,,,,
+TENB,kept,,"greenhouse:tenableinc, greenhouse:tenable, lever:tenable",greenhouse:tenableinc(21m),2024-06-30,2026-10-31,21.0,16.0,1.0
+RPD,dropped,"no whole-board Wayback capture for any tried token (board likely on Workday/iCIMS/own site, or token wrong)","greenhouse:rapid7, lever:rapid7",,,,,,
+WK,dropped,"no whole-board Wayback capture for any tried token (board likely on Workday/iCIMS/own site, or token wrong)","greenhouse:workiva, lever:workiva",,,,,,
+SPT,dropped,"only 10 calendar months with any whole-board capture (10 captures, 2018-10-10 to 2026-11-20); below the 12-month minimum, not fetched","greenhouse:sproutsocial, lever:sproutsocial",,,,,,
+DBX,dropped,"only 1 calendar months with any whole-board capture (1 captures, 2026-11-20 to 2026-11-20); below the 12-month minimum, not fetched","greenhouse:dropbox, lever:dropbox",,,,,,
+FIVN,dropped,"only 1 calendar months with any whole-board capture (1 captures, 2026-11-20 to 2026-11-20); below the 12-month minimum, not fetched","greenhouse:five9, lever:five9",,,,,,
+BIGC,dropped,"no whole-board Wayback capture for any tried token (board likely on Workday/iCIMS/own site, or token wrong)","greenhouse:bigcommerce, lever:bigcommerce",,,,,,
+ZETA,dropped,"only 5 calendar months with any whole-board capture (6 captures, 2025-06-30 to 2026-10-13); below the 12-month minimum, not fetched","greenhouse:zetaglobal, lever:zetaglobal",,,,,,
+SEMR,dropped,"no whole-board Wayback capture for any tried token (board likely on Workday/iCIMS/own site, or token wrong)","greenhouse:semrush, lever:semrush",,,,,,
+DV,kept,,"greenhouse:doubleverify, lever:doubleverify",greenhouse:doubleverify(45m),2020-09-30,2026-08-31,45.0,28.0,1.0
+IAS,dropped,"no whole-board Wayback capture for any tried token (board likely on Workday/iCIMS/own site, or token wrong)","greenhouse:integralads, lever:integralads",,,,,,
+CWAN,dropped,no Yahoo price history (delisted or renamed): Yahoo CWAN: no observations,"greenhouse:clearwateranalytics, lever:clearwateranalytics",greenhouse:clearwateranalytics(25m),2019-07-31,2022-01-31,25.0,19.0,1.0
+ALKT,dropped,"no whole-board Wayback capture for any tried token (board likely on Workday/iCIMS/own site, or token wrong)","greenhouse:alkami, lever:alkami",,,,,,
+JAMF,dropped,"only 2 calendar months with any whole-board capture (2 captures, 2022-01-28 to 2022-05-18); below the 12-month minimum, not fetched","greenhouse:jamf, lever:jamf",,,,,,
+NTNX,dropped,"no whole-board Wayback capture for any tried token (board likely on Workday/iCIMS/own site, or token wrong)","greenhouse:nutanix, lever:nutanix",,,,,,
+RNG,dropped,"no whole-board Wayback capture for any tried token (board likely on Workday/iCIMS/own site, or token wrong)","greenhouse:ringcentral, lever:ringcentral",,,,,,
+INTA,dropped,"no whole-board Wayback capture for any tried token (board likely on Workday/iCIMS/own site, or token wrong)","greenhouse:intapp, lever:intapp",,,,,,
+BL,dropped,"no whole-board Wayback capture for any tried token (board likely on Workday/iCIMS/own site, or token wrong)","greenhouse:blackline, lever:blackline",,,,,,
+DOMO,dropped,"Yahoo history for this ticker starts 2026-07-31: only 0 posting months fall inside it (board archived mostly before the listing date, or ticker reused)","greenhouse:domo, lever:domo",greenhouse:domo(32m),2020-11-30,2025-09-30,32.0,18.0,1.0
+QLYS,dropped,"no whole-board Wayback capture for any tried token (board likely on Workday/iCIMS/own site, or token wrong)","greenhouse:qualys, lever:qualys",,,,,,
+VRNS,dropped,"no whole-board Wayback capture for any tried token (board likely on Workday/iCIMS/own site, or token wrong)","greenhouse:varonis, lever:varonis",,,,,,
+CXM,kept,,"greenhouse:sprinklr, lever:sprinklr",greenhouse:sprinklr(28m),2020-09-30,2023-03-31,28.0,23.0,1.0
+BAND,dropped,company name/domain not found in archived board bodies (identity unverified),"greenhouse:bandwidth, lever:bandwidth",,,,,,
+CVLT,dropped,"only 8 calendar months with any whole-board capture (11 captures, 2025-05-03 to 2026-11-20); below the 12-month minimum, not fetched","greenhouse:commvault, lever:commvault",,,,,,
+TTD,kept,,"greenhouse:thetradedesk, lever:thetradedesk",greenhouse:thetradedesk(21m),2024-02-29,2026-06-30,21.0,14.0,1.0
+VERX,dropped,"no whole-board Wayback capture for any tried token (board likely on Workday/iCIMS/own site, or token wrong)","greenhouse:vertexinc, lever:vertexinc",,,,,,
+EXFY,dropped,"only 1 calendar months with any whole-board capture (1 captures, 2026-11-20 to 2026-11-20); below the 12-month minimum, not fetched","greenhouse:expensify, lever:expensify, ashby:expensify",,,,,,
+SAIL,dropped,"no whole-board Wayback capture for any tried token (board likely on Workday/iCIMS/own site, or token wrong)","greenhouse:sailpoint, lever:sailpoint",,,,,,
+OLO,dropped,no Yahoo price history (delisted or renamed): Yahoo OLO: HTTP 404,"greenhouse:olo, lever:olo",lever:olo(27m),2020-09-30,2026-11-30,27.0,8.0,1.0
+APP,dropped,"too little history: 13 valid months, 5 3-month growth pairs","greenhouse:applovin, lever:applovin",greenhouse:applovin lever:applovin,2019-07-31,2026-11-30,,,
+PAYC,dropped,"no whole-board Wayback capture for any tried token (board likely on Workday/iCIMS/own site, or token wrong)","greenhouse:paycom, lever:paycom",,,,,,
+PCTY,dropped,"no whole-board Wayback capture for any tried token (board likely on Workday/iCIMS/own site, or token wrong)","greenhouse:paylocity, lever:paylocity",,,,,,
+AVPT,dropped,"only 2 calendar months with any whole-board capture (2 captures, 2023-10-19 to 2026-04-05); below the 12-month minimum, not fetched","greenhouse:avepoint, lever:avepoint",,,,,,
+PEGA,dropped,"no whole-board Wayback capture for any tried token (board likely on Workday/iCIMS/own site, or token wrong)","greenhouse:pegasystems, lever:pegasystems",,,,,,
+MQ,kept,,"greenhouse:marqeta, lever:marqeta",greenhouse:marqeta(49m),2019-08-31,2026-06-30,49.0,29.0,1.0
+WEAV,dropped,"Yahoo history for this ticker starts 2026-07-31: only 0 posting months fall inside it (board archived mostly before the listing date, or ticker reused)","greenhouse:weave, greenhouse:weavehq, lever:weave",greenhouse:weavehq(24m),2021-01-31,2024-11-30,24.0,13.0,0.5
+FRSH,dropped,"no whole-board Wayback capture for any tried token (board likely on Workday/iCIMS/own site, or token wrong)","greenhouse:freshworks, lever:freshworks",,,,,,
+MNDY,dropped,"no whole-board Wayback capture for any tried token (board likely on Workday/iCIMS/own site, or token wrong)","greenhouse:mondaycom, lever:mondaycom",,,,,,
+GWRE,dropped,"only 3 calendar months with any whole-board capture (4 captures, 2021-04-23 to 2024-10-08); below the 12-month minimum, not fetched","greenhouse:guidewire, lever:guidewire",,,,,,
+ADSK,dropped,"no whole-board Wayback capture for any tried token (board likely on Workday/iCIMS/own site, or token wrong)","greenhouse:autodesk, lever:autodesk",,,,,,
+PANW,dropped,"no whole-board Wayback capture for any tried token (board likely on Workday/iCIMS/own site, or token wrong)","greenhouse:paloaltonetworks, lever:paloaltonetworks",,,,,,
+FTNT,dropped,"no whole-board Wayback capture for any tried token (board likely on Workday/iCIMS/own site, or token wrong)","greenhouse:fortinet, lever:fortinet",,,,,,
+CYBR,dropped,"no whole-board Wayback capture for any tried token (board likely on Workday/iCIMS/own site, or token wrong)","greenhouse:cyberark, lever:cyberark",,,,,,
+TYL,dropped,"no whole-board Wayback capture for any tried token (board likely on Workday/iCIMS/own site, or token wrong)","greenhouse:tylertech, lever:tylertech",,,,,,
+MANH,dropped,"no whole-board Wayback capture for any tried token (board likely on Workday/iCIMS/own site, or token wrong)","greenhouse:manhattanassociates, lever:manhattanassociates",,,,,,
+INTU,dropped,"no whole-board Wayback capture for any tried token (board likely on Workday/iCIMS/own site, or token wrong)","greenhouse:intuit, lever:intuit",,,,,,

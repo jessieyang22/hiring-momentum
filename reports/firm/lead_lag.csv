@@ -1,0 +1,3 @@
+window,mean_rank_corr_with_g3_total,hac_t,months
+past 3m return (t-3..t),0.10467853225206167,1.8120138740662886,40
+next 3m return (t..t+3),-0.006245764039881692,-0.16712455643501634,40

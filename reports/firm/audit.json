@@ -1,0 +1,65 @@
+{
+  "data_mode": "historical",
+  "analysis_end": "2026-11-30",
+  "first_month_with_9_names": "2021-09-30",
+  "first_trade_date": "2023-09-30",
+  "traded_months": 24,
+  "universe": [
+    "AMPL",
+    "APPN",
+    "ASAN",
+    "BOX",
+    "BRZE",
+    "CXM",
+    "DDOG",
+    "DOCN",
+    "DUOL",
+    "DV",
+    "GTLB",
+    "IOT",
+    "MQ",
+    "PD",
+    "PLTR",
+    "SNOW",
+    "TEAM",
+    "TENB",
+    "TTD",
+    "TWLO",
+    "YEXT",
+    "ZS"
+  ],
+  "companies_with_growth": 22,
+  "posting_rows": 905,
+  "growth_rows": 702,
+  "portfolio_months": 40,
+  "median_names_per_month": 11.0,
+  "first_posting_month": "2017-02-28",
+  "last_posting_month": "2026-11-30",
+  "revenue_rows": 26,
+  "revenue_companies": [
+    "DDOG",
+    "SNOW",
+    "ZS"
+  ],
+  "primary_signal": "g3_total",
+  "hedge_benchmark": "IGV",
+  "beta": "36m trailing monthly, Blume 0.67/0.33, clipped 0.25-3",
+  "costs": {
+    "one_way_bps": 10,
+    "borrow_bps_annual": 100,
+    "cash_rate": 0
+  },
+  "option_model": {
+    "model": "Black-Scholes, r=0, 1-month, K=100%/80%",
+    "iv_input": "trailing 12m realized vol x {1.0,1.25}",
+    "markup": 0.1,
+    "label": "APPROXIMATION - no historical option prices used"
+  },
+  "source_manifest_retrieved": "2026-12-15T04:47:11.392669+00:00",
+  "normalized_hashes": {
+    "fundamentals.csv": "67c2a63f072195b34c6309107d586640d47b518134fe20998c6f48f063dff214",
+    "postings.csv": "7d79dde06d9528c0bb7d21e16508cc78d2ffb52bab37c5d0d134c9d56df04e2f",
+    "prices.csv": "9d6a8c048272db95a723acb7c308759bebe4dd499f0c98e7367ffc44c1e731f1",
+    "universe_log.csv": "2c7ea902b738dc92a34884bb572847bda64e78f3e0b691120f939c089aa88ecb"
+  }
+}

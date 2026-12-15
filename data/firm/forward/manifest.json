@@ -1,0 +1,13 @@
+{
+  "runs": [
+    {
+      "date": "2026-12-14",
+      "collected_at_utc": "2026-12-14T21:58:29+00:00",
+      "boards": 45,
+      "companies": 45,
+      "attempts": 196,
+      "csv_sha256": "f371b9fc245722937cf94b96fa86f08a725308a67c6c2c2ee60b1252eb555463"
+    }
+  ],
+  "note": "Live public ATS API pulls. Each dated CSV is what the board showed at collection time; never edited afterwards. A company can appear on more than one board; analysis must pick one board per company and never compute growth across boards."
+}
